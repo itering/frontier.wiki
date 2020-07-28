@@ -1,0 +1,33 @@
+
+
+为了方便交流，原生资产指substrate中的balances模块资产，而以太坊特指evm中的主资产。
+
+
+
+#### 在metamask中执行交易的注意事项
+
+gasPrice必须为0，如果地址上没有以太坊余额的话。
+
+
+
+#### 加以太坊
+
+只能自己给自己加，前提是自己有原生资产，调用evm.depositDeposit(value)，这里的value就是原生资产，1个UNIT原生balance会转换成10^15个以太坊，交易成功后原生资产减1，以太坊增加10^15.
+
+
+
+#### 减以太坊
+
+只能自己给自己减，前提是自己有以太坊，并有足够的原生资产做手续费，调用evm.withdrawDeposit(value)，这里的value就是原生资产，1个UNIT原生balance会转换成10^15个以太坊，交易成功后原生资产加1，以太坊减少10^15.
+
+
+
+#### 获得substrate账户的以太坊地址
+
+```bash
+cd frontier/template/utils
+
+npm install
+
+node . --evm-address 5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty
+```
