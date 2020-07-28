@@ -1,6 +1,8 @@
+为了方便交流：
 
-
-为了方便交流，原生资产指substrate中的balances模块资产，而以太坊特指evm中的主资产。
+    原生资产：指substrate中的balances模块资产；
+    以太坊：特指evm中的主资产；
+    ERC20令牌：ERC20定义的资产；
 
 
 
