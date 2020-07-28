@@ -1,3 +1,5 @@
+调用未实现的web3 rpc接口时，现在的逻辑是直接panick，节点会挂掉。
+
 为了方便交流：
 
     原生资产：指substrate中的balances模块资产；
