@@ -6,9 +6,13 @@
     以太坊：特指evm中的主资产，并非指现实中的以太坊；
     令牌：合约定义的资产；
 
+### template docker运行
 
+暴露9933端口供rpc调用
 
-### 注意事项
+`docker run -p 9933:9933 -t frontier-node-dev cargo run --bin frontier-template-node --release -- --dev --rpc-methods=unsafe --rpc-external=true --ws-external=true --rpc-cors=all`
+
+### 问题
 
 #### 调用不存在的rpc，节点会挂掉
 
