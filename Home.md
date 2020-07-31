@@ -3,7 +3,6 @@
 为了方便交流：
 
     原生资产：指substrate中的balances模块资产；
-    以太坊：特指evm中的主资产，并非指现实中的以太坊；
     令牌：合约定义的资产；
 
 ### template docker运行
@@ -23,16 +22,14 @@
 如果地址上没有以太坊余额的话，gasPrice必须为0，要到详细页面手工设置，因为默认的0是个很小的数字，并不是0。
 
 
-
-### 加以太坊
-
-只能自己给自己加，前提是自己有原生资产，调用evm.depositBalance(value)，这里的value就是原生资产，1个UNIT原生balance会转换成10^15个以太坊，交易成功后原生资产减1，以太坊增加10^15.
-
-
-
-### 减以太坊
-
-只能自己给自己减，前提是自己有以太坊，并有足够的原生资产做手续费，调用evm.withdrawBalance(value)，这里的value就是原生资产，1个UNIT原生balance会转换成10^15个以太坊，交易成功后原生资产加1，以太坊减少10^15.
+#### 创建账户，并获得资产
+1. 使用subkey 生成一个sr25519的account，记录助记词（或者secret seed）和Public Key
+2. 在https://polkadot.js.org/中使用助记词（或者secret seed）导入账号
+3. 根据Public key得到对应的evm地址
+4. 根据evm地址计算得到substrate_account_id
+5. 给substrate_account_id转账
+6. 使用account执行evm.withdraw一定数量的资产
+7. 检查account是否有资产了
 
 
 
