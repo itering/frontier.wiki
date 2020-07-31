@@ -23,13 +23,13 @@
 
 
 #### 创建账户，并获得资产
-1. 使用subkey 生成一个sr25519的account，记录助记词（或者secret seed）和Public Key
-2. 在https://polkadot.js.org/中使用助记词（或者secret seed）导入账号
+1. 使用subkey 生成一个sr25519的account1，记录助记词（或者secret seed）和Public Key
+2. 在https://polkadot.js.org/中使用助记词（或者secret seed）导入账号account1，并给account1转一些作为手续费
 3. 根据Public key得到对应的evm地址
-4. 根据evm地址计算得到substrate_account_id
-5. 给substrate_account_id转账
-6. 使用account执行evm.withdraw一定数量的资产
-7. 检查account是否有资产了
+4. 根据evm地址计算得到account2
+5. 给account2转账
+6. 使用account1执行evm.withdraw一定数量的资产
+7. 检查account1是否有资产了
 
 
 
