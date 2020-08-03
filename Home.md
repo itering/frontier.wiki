@@ -31,6 +31,12 @@
 6. 使用account1执行evm.withdraw一定数量的资产
 7. 检查account1是否有资产了
 
+#### 使用以太坊钱包
+设置节点rpc地址，生成（或者试用已有）地址，然后通过balances模块给这个地址对应的address_account_id转账，转账成功后通过web3 rpc可以验证有没有到账，此时就能设置节点rpc地址，生成（或者试用已有）地址，然后通过balances模块给这个地址对应的address_account_id转账，转账成功后通过web3 rpc可以验证有没有到账，此时就能用这个钱包操作
+
+#### 给合约转账，并转出
+得到合约地址，然后计算出合约地址的address_account_id，然后给这个账号转账;
+调用合约的claim等方法，从合约转到调用地址，验证合约地址和调用地址对应的address_account_id有没有变化
 
 
 ### 获得substrate账户的以太坊地址
